@@ -14,10 +14,6 @@ venv/
 
 .ipynb_checkpoints/
 
-# Model Files
-
-*.pkl
-
 # IDE
 
 .vscode/
