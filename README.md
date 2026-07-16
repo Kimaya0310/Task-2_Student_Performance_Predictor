@@ -195,7 +195,8 @@ http://127.0.0.1:5000
 - Add model retraining functionality
 
 ---
-
+## Live Demo Link: https://task-2-student-performance-predictor.onrender.com
+---
 ## 👨‍💻 Author
 
 **Kimaya Bhaskar**
