@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Performance Predictor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🎓 Student Performance Predictor</h1>
+
+        <p class="subtitle">
+            Predict whether a student is likely to PASS or FAIL using
+            a Logistic Regression Machine Learning model.
+        </p>
+
+        <form id="predictionForm">
+
+            <div class="input-group">
+
+                <label>Study Time (1 - 4)</label>
+
+                <input
+                    type="number"
+                    id="studytime"
+                    min="1"
+                    max="4"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Previous Failures</label>
+
+                <input
+                    type="number"
+                    id="failures"
+                    min="0"
+                    max="4"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Absences</label>
+
+                <input
+                    type="number"
+                    id="absences"
+                    min="0"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>First Period Grade (G1)</label>
+
+                <input
+                    type="number"
+                    id="g1"
+                    min="0"
+                    max="20"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Second Period Grade (G2)</label>
+
+                <input
+                    type="number"
+                    id="g2"
+                    min="0"
+                    max="20"
+                    required>
+
+            </div>
+
+            <div class="button-group">
+
+                <button
+                    type="submit"
+                    class="predict-btn">
+
+                    Predict
+
+                </button>
+
+                <button
+                    type="reset"
+                    class="reset-btn">
+
+                    Reset
+
+                </button>
+
+            </div>
+
+        </form>
+
+        <div id="loading"
+             class="loading">
+
+            Predicting...
+
+        </div>
+
+        <div id="result"
+             class="result-card">
+
+            <h2 id="predictionText"></h2>
+
+            <p id="confidenceText"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
